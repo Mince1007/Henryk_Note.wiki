@@ -14,3 +14,6 @@ computed和watch都是以vue的依赖追踪机制为基础的，
 * watch支持异步
 * watch不支持缓存，监听的数据改变会直接触发相应的操作
 * watch监听函数有两个参数(newValue, oldValue)
+
+
+### computed如何实现缓存
