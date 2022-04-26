@@ -2,12 +2,12 @@
 js加载影响DOM树的构建；css加载影响js的
 
 ## 2.如何实现浏览器内多个不同Tab通信
-BroadCast Channel：广播频道，允许同源的不同浏览器窗口，Tab页，frame或者 iframe 下的不同文档之间相互通信 
-localstorage: 浏览器不同标签共用的缓存空间，可用于不同标签页之间的通信 
-setInterval + cookie: 通过定时更新cookie信息，检测cookie变化实现不同标签页通信 
-sharedWorker: 可被多个window同时使用，仅限同源下 
-websocket: 全双工通信 
-postMessage: 可用于不同tab通信，前提是两个标签页有依赖关系，可以获取到另一个页面的window对象 
+> **BroadCast Channel**：广播频道，允许同源的不同浏览器窗口，Tab页，frame或者 iframe 下的不同文档之间相互通信
+> **localstorage**: 浏览器不同标签共用的缓存空间，可用于不同标签页之间的通信 
+> **setInterval + cookie**: 通过定时更新cookie信息，检测cookie变化实现不同标签页通信 
+> **sharedWorker**: 可被多个window同时使用，仅限同源下 
+> **websocket**: 全双工通信 
+> **postMessage**: 可用于不同tab通信，前提是两个标签页有依赖关系，可以获取到另一个页面的window对象 
 
 ## 3.理解生命周期DOMContentLoaded、load、beforeUnload、unload
 DOMContentLoaded: 
