@@ -16,4 +16,9 @@ computed和watch都是以vue的依赖追踪机制为基础的，
 * watch监听函数有两个参数(newValue, oldValue)
 
 
+
+
 ### 2.computed如何实现缓存
+
+
+### 3.vue模板是如何编译的
