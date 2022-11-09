@@ -34,3 +34,7 @@ function factorial(n, total) {
 factorial(5, 1) // 120
 
 ```
+
+### 动态规划
+#### 1.背包问题
+
